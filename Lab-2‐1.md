@@ -33,3 +33,12 @@ Source: https://www.geeksforgeeks.org/cisco-router-modes/#
 `(config)interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)`
 
 `(config-if-range)switchport access vlan x (defines the vlan for all ports in the range)`
+## IP Routing
+`(config)ip routing (turns on routing on multilayer switches)`
+
+`(config)interface vlan x (brings you into vlan interface config mode)`
+
+`(config-if)ip address 10.x.x.x 255.x.x.x`
+
+`(config-if)no shutdown`
+* NOTE: This only needs to be set on the router-switch acting as the gateway for the vlan

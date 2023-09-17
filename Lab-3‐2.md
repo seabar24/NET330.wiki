@@ -16,7 +16,6 @@ Adding Server Pools can be done within the DHCP Services tab on the Server.
 * Start IP Address - The start of the DHCP Pool of Addresses. This will be the first Address pulled from the DHCP Server in a specific VLAN.
 * Maximum Number of Users - Sets the total amount of users that can be pulled within the subnet range with the first IP being the starting IP Address.
 * Default Gateway - Set this based on the VLANs Default Gateway Address being assigned.
-* DNS is set to `0.0.0.0`
 * Subnet mask should be set to correct VLAN's subnet mask.
 * Max Users should be set to the amount of hosts required for each VLAN.
 Once done, add the Pool to the rest of the DHCP Server Pool.

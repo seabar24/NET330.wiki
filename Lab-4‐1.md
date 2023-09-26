@@ -8,9 +8,9 @@
 
 ## Cisco Switch Configurations
 
-* [North-Yonder-Wing-SW-Clinic]()
-* [South-Yonder-Wing-SW-Admin]()
-* [Yonder-MLS]()
+* [North-Yonder-Wing-SW-Clinic](https://github.com/seabar24/NET330/blob/Home/North-Yonder-Wing-SW-Clinic.txt)
+* [South-Yonder-Wing-SW-Admin](https://github.com/seabar24/NET330/blob/Home/South-Yonder-Wing-SW-Admin.txt)
+* [Yonder-MLS](https://github.com/seabar24/NET330/blob/Home/Yonder-MLS.txt)
 
 ## Consoling into Switch
 This involves using a console cable that connects to one of the three switches from the Lab Prep and directly into a USB port on your workstation.

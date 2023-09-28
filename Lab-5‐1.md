@@ -8,7 +8,7 @@
 
 ## DNS Server Setup
 
-For DNS Server setup, you must first assign the appropriate IP Address, Subnet Mask, and Default Gateway.
+For DNS Server setup, you must first assign the appropriate IP Address, Subnet Mask, and Default Gateway. Then connect it to the `Data Center Core` switch.
 
 Next go within the `Service` tab, and select `DNS` as the service. Make sure this is turned on.
 

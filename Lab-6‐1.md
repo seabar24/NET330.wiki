@@ -27,3 +27,5 @@ In this example, the `inside` interface is set to the 10.0.0.2 server, while the
 This command will set a static NAT address for an inside address, the 10.0.0.2 server, to be seen outside as 50.0.0.1.
 
 `R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1`
+
+This sets it statically, meaning the only IP that 10.0.0.2 will be able to be seen as outside the network is 50.0.0.1, and the 10.0.0.2 server is the only one that can use 50.0.0.1. 

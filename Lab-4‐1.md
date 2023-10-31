@@ -2,7 +2,7 @@
 
 ![image](https://github.com/seabar24/NET330/assets/71162295/0cce2905-dbec-4657-b4e4-e2c1760ae69c)
 
-## Network Design
+## Network Diagram
 
 ![image](https://github.com/seabar24/NET330/assets/71162295/f10762cd-9932-44a8-a36a-04f18658053e)
 

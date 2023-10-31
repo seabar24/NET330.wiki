@@ -2,7 +2,7 @@
 
 * [Lab 9-2](https://drive.google.com/file/d/1diYR-KeBcl_85qo0866yTftgp-8Mb7UR/view?usp=sharing)
 
-## Network Design
+## Network Diagram
 
 ![image](https://github.com/seabar24/NET330/assets/71162295/65273d97-5eab-4ab5-80b7-f1cd4b59cb38)
 
